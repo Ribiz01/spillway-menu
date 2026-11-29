@@ -525,35 +525,23 @@
  },
  "item-75": {
   "src": "assets/menu/item-75.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Tea — Rooibos / Five Roses",
-  "source_url": "https://www.matemundo.co.uk/Rooibos-a-tea-like-no-other-What-is-it-and-what-makes-it-special-blog-eng-1746777650.html",
-  "credit": "matemundo.co.uk",
-  "original_url": "https://www.matemundo.co.uk/data/include/img/news/1746777650.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Tea — Rooibos / Five Roses photograph"
  },
  "item-76": {
   "src": "assets/menu/item-76.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Ginger Tea",
-  "source_url": "https://community.theasianparent.com/recipe/salabat_filipino_ginger_tea_/3804",
-  "credit": "community.theasianparent.com",
-  "original_url": "https://static.cdntap.com/parenttown-prod/recipes/recipe/16080066339730.jpg?height=450&quality=90&width=800"
+  "kind": "drink",
+  "alt": "Illustrative Ginger Tea photograph"
  },
  "item-77": {
   "src": "assets/menu/item-77.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Lemon Tea",
-  "source_url": "https://nutrabay.com/magazine/web-stories/top-10-foods-with-healthy-fats-copy",
-  "credit": "nutrabay.com",
-  "original_url": "https://images.unsplash.com/photo-1615484477112-677decb29c57?fit=max&fm=jpg&h=4129&ixid=M3wxMzcxOTN8MHwxfHNlYXJjaHwzfHxsZW1vbiUyMHRlYXxlbnwwfHx8fDE2OTc2OTkzNjJ8MA&ixlib=rb-4.0.3&w=4129"
+  "kind": "drink",
+  "alt": "Illustrative Lemon Tea photograph"
  },
  "item-78": {
   "src": "assets/menu/item-78.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Instant Coffee",
-  "source_url": "https://unsplash.com/es/s/fotos/caf%C3%A9-negro",
-  "credit": "unsplash.com",
-  "original_url": "https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNhZiVDMyVBOSUyMG5lZ3JvfGVufDB8fDB8fHww&ixlib=rb-4.1.0&q=60&w=3000"
+  "kind": "drink",
+  "alt": "Illustrative Instant Coffee photograph"
  },
  "item-80": {
   "src": "assets/menu/item-80.webp",
@@ -589,19 +577,13 @@
  },
  "item-84": {
   "src": "assets/menu/item-84.webp",
-  "kind": "product",
-  "alt": "Photo illustrating Belgravia",
-  "source_url": "https://www.deeliver.co.za/products/belgravia-london-dry-gin-750ml?srsltid=AfmBOopE-F7wDFRVWBnugJrwpll-JVcexv3xCTJ707ic5fCE5blhfKt0",
-  "credit": "deeliver.co.za",
-  "original_url": "https://www.deeliver.co.za/cdn/shop/files/belgravia-london-dry-gin-750ml.jpg?v=1742658342"
+  "kind": "drink",
+  "alt": "Illustrative Belgravia photograph"
  },
  "item-86": {
   "src": "assets/menu/item-86.webp",
-  "kind": "product",
-  "alt": "Photo illustrating Shisha",
-  "source_url": "https://shopdop.in/cdn/shop/files/SilvertonHookah-Silver.jpg?v=1707299855",
-  "credit": "shopdop.in",
-  "original_url": "https://shopdop.in/cdn/shop/files/SilvertonHookah-Silver.jpg?v=1707299855"
+  "kind": "drink",
+  "alt": "Illustrative Shisha photograph"
  },
  "item-87": {
   "src": "assets/menu/item-87.webp",
@@ -613,11 +595,8 @@
  },
  "item-88": {
   "src": "assets/menu/item-88.webp",
-  "kind": "product",
-  "alt": "Photo illustrating Rent a Throw",
-  "source_url": "https://luxusni-deky.cz/blog/jak-vybrat-potah-na-sedacku/",
-  "credit": "luxusni-deky.cz",
-  "original_url": "https://www.mkluzkoviny.cz/data/images/products/46518/5441-fleece_deka_seda.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Rent a Throw photograph"
  },
  "item-89": {
   "src": "assets/menu/item-89.webp",
@@ -829,90 +808,57 @@
  },
  "item-116": {
   "src": "assets/menu/item-116.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Blue Lagoon",
-  "source_url": "https://vintageamericancocktails.com/blue-lagoon-cocktail-recipe/",
-  "credit": "vintageamericancocktails.com",
-  "original_url": "https://vintageamericancocktails.com/wp-content/uploads/2022/04/blue_lagoon.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Blue Lagoon photograph"
  },
  "item-117": {
   "src": "assets/menu/item-117.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Long Island",
-  "source_url": "https://www.supergoldenbakes.com/long-island-iced-tea/",
-  "credit": "supergoldenbakes.com",
-  "original_url": "https://www.supergoldenbakes.com/wordpress/wp-content/uploads/2019/07/Long_island_iced_tea-1-4s.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Long Island photograph"
  },
  "item-118": {
   "src": "assets/menu/item-118.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Margarita",
-  "source_url": "https://bols.com/products/classic-margarita",
-  "credit": "bols.com",
-  "original_url": "https://bols.com/cdn/shop/files/Margarita-Cocktail-Bols-Triple-Sec-Liqueur.jpg?v=1779115784&width=1200"
+  "kind": "drink",
+  "alt": "Illustrative Margarita photograph"
  },
  "item-119": {
   "src": "assets/menu/item-119.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Mojito",
-  "source_url": "https://cookieandkate.com/classic-mojito-recipe/",
-  "credit": "cookieandkate.com",
-  "original_url": "https://cookieandkate.com/images/2020/08/best-mojito-recipe-2.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Mojito photograph"
  },
  "item-120": {
   "src": "assets/menu/item-120.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Passion Fruit",
-  "source_url": "https://www.crowdedkitchen.com/passion-fruit-martini/",
-  "credit": "crowdedkitchen.com",
-  "original_url": "https://www.crowdedkitchen.com/wp-content/uploads/2021/01/passion-fruit-martini-11.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Passion Fruit photograph"
  },
  "item-121": {
   "src": "assets/menu/item-121.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Piña Colada",
-  "source_url": "https://www.liquor.com/recipes/pina-colada/",
-  "credit": "liquor.com",
-  "original_url": "https://www.liquor.com/thmb/xcDUOpwXWVnbOfTvJ0uHWElVawE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__liquor__2019__02__13090826__pina-colada-720x720-recipe-253f1752769447f6998afd2b9469c24e.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Piña Colada photograph"
  },
  "item-122": {
   "src": "assets/menu/item-122.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Sex on the Beach",
-  "source_url": "https://preppykitchen.co.uk/sex-on-the-beach/",
-  "credit": "preppykitchen.co.uk",
-  "original_url": "https://preppykitchen.co.uk/wp-content/uploads/2024/07/Sex-on-the-Beach-Feature.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Sex on the Beach photograph"
  },
  "item-123": {
   "src": "assets/menu/item-123.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Strawberry Daiquiri",
-  "source_url": "https://www.shakedrinkrepeat.com/strawberry-daiquiri/",
-  "credit": "shakedrinkrepeat.com",
-  "original_url": "https://www.shakedrinkrepeat.com/wp-content/uploads/2021/05/strawberry-daiquiri-2.jpg"
+  "kind": "drink",
+  "alt": "Illustrative Strawberry Daiquiri photograph"
  },
  "item-124": {
   "src": "assets/menu/item-124.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Tequila Sunrise",
-  "source_url": "https://dudethatcookz.com/tequila-sunrise-cocktail/",
-  "credit": "dudethatcookz.com",
-  "original_url": "https://dudethatcookz.com/wp-content/uploads/2025/01/tequila_sunrise_9.jpg.webp"
+  "kind": "drink",
+  "alt": "Illustrative Tequila Sunrise photograph"
  },
  "item-125": {
   "src": "assets/menu/item-125.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Whiskey Sour",
-  "source_url": "https://www.bonappetit.com/recipe/whiskey-sour",
-  "credit": "bonappetit.com",
-  "original_url": "https://assets.bonappetit.com/photos/63a4b2aba1a7b40ea0bebd03/1:1/w_1200%2Cc_limit/WhiskeySour.jpeg"
+  "kind": "drink",
+  "alt": "Illustrative Whiskey Sour photograph"
  },
  "item-126": {
   "src": "assets/menu/item-126.webp",
-  "kind": "food",
-  "alt": "Photo illustrating Malawi Shandy",
-  "source_url": "https://www.dontmissmyplate.com/how-to-make-drinks/2026/8/13/malawi-shandy-recipe",
-  "credit": "dontmissmyplate.com",
-  "original_url": "https://static1.squarespace.com/static/5ba85f7c9b8fe84261a1e41c/60ef1adcdf7cd01ea0343d6e/6a7de064061672093aea2817/1786639233471/20260531_195317.jpg?format=1500w"
+  "kind": "drink",
+  "alt": "Illustrative Malawi Shandy photograph"
  }
 }

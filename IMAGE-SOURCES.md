@@ -6,6 +6,8 @@ All images are hosted locally in `dist/assets/menu`. The menu displays represent
 
 All food items except Chicken Wings, Fish and the platters (which keep their existing illustrative images) now use a consistent set of illustrative photos generated with Bloom AI (Nov 2026): dark slate, charcoal-ember backdrop. No credit link is shown for these.
 
+The cocktails, teas, coffee, Whiskey Sour, Malawi Shandy, Shisha, Rent a Throw and Belgravia (shown as the Gin & Tonic 440ml can) also use Bloom-generated photos in the same style. Branded bottles, beers, wines, spirits and soft drinks keep their real product photos.
+
 ## Sourced images
 
 - Gordon’s Dry Gin: [potravinydomov.itesco.sk](https://potravinydomov.itesco.sk/shop/en-SK/products/206546603)
@@ -60,18 +62,11 @@ All food items except Chicken Wings, Fish and the platters (which keep their exi
 - Budweiser: [item.rakuten.co.jp](https://item.rakuten.co.jp/abinbev/bud330_btl_24/)
 - Hunters Gold / Dry: [mothercityliquor.co.za](https://mothercityliquor.co.za/products/hunters-gold-660ml)
 - Water: Spillway Car Wash & Grill (own photo of the Spillway Premium Mineral Water bottle)
-- Tea — Rooibos / Five Roses: [matemundo.co.uk](https://www.matemundo.co.uk/Rooibos-a-tea-like-no-other-What-is-it-and-what-makes-it-special-blog-eng-1746777650.html)
-- Ginger Tea: [community.theasianparent.com](https://community.theasianparent.com/recipe/salabat_filipino_ginger_tea_/3804)
-- Lemon Tea: [nutrabay.com](https://nutrabay.com/magazine/web-stories/top-10-foods-with-healthy-fats-copy)
-- Instant Coffee: [unsplash.com](https://unsplash.com/es/s/fotos/caf%C3%A9-negro)
 - Fruticana: [pnp.co.za](https://www.pnp.co.za/frutica-orange-juice-430ml/p/000000000000815673_EA)
 - Fanta / Sprite / Coca-Cola / Zero: [torbjorns-catering.no](https://www.torbjorns-catering.no/produkt/brus-assortert-utvalg/)
 - Schweppes Tonic / Soda / Lemonade: [africanhut.com](https://www.africanhut.com/products/schweppes-dry-lemon-300ml)
 - Red Bull: [myamericanshop.be](https://www.myamericanshop.be/products/red-bull-energy-drink-original)
-- Belgravia: [deeliver.co.za](https://www.deeliver.co.za/products/belgravia-london-dry-gin-750ml?srsltid=AfmBOopE-F7wDFRVWBnugJrwpll-JVcexv3xCTJ707ic5fCE5blhfKt0)
-- Shisha: [shopdop.in](https://shopdop.in/cdn/shop/files/SilvertonHookah-Silver.jpg?v=1707299855)
 - Coal: [b2hookah.com](https://b2hookah.com/collections/blackcocos-charcoal)
-- Rent a Throw: [luxusni-deky.cz](https://luxusni-deky.cz/blog/jak-vybrat-potah-na-sedacku/)
 
 ## Drinks added November 2026
 
@@ -104,14 +99,3 @@ All food items except Chicken Wings, Fish and the platters (which keep their exi
 
 ## Cocktails
 
-- Blue Lagoon: [vintageamericancocktails.com](https://vintageamericancocktails.com/blue-lagoon-cocktail-recipe/)
-- Long Island: [supergoldenbakes.com](https://www.supergoldenbakes.com/long-island-iced-tea/)
-- Margarita: [bols.com](https://bols.com/products/classic-margarita)
-- Mojito: [cookieandkate.com](https://cookieandkate.com/classic-mojito-recipe/)
-- Passion Fruit: [crowdedkitchen.com](https://www.crowdedkitchen.com/passion-fruit-martini/)
-- Piña Colada: [liquor.com](https://www.liquor.com/recipes/pina-colada/)
-- Sex on the Beach: [preppykitchen.co.uk](https://preppykitchen.co.uk/sex-on-the-beach/)
-- Strawberry Daiquiri: [shakedrinkrepeat.com](https://www.shakedrinkrepeat.com/strawberry-daiquiri/)
-- Tequila Sunrise: [dudethatcookz.com](https://dudethatcookz.com/tequila-sunrise-cocktail/)
-- Whiskey Sour: [bonappetit.com](https://www.bonappetit.com/recipe/whiskey-sour)
-- Malawi Shandy: [dontmissmyplate.com](https://www.dontmissmyplate.com/how-to-make-drinks/2026/8/13/malawi-shandy-recipe)
