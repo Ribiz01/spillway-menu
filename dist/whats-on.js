@@ -47,14 +47,15 @@
         .filter(i => i && i.title)
         .map(i => ({ i, n: nextIn(i, today) }))
         .filter(x => x.n !== null)
-        .sort((a, b) => (b.i.image ? 1 : 0) - (a.i.image ? 1 : 0) || a.n - b.n);
+        .sort((a, b) => ((b.i.image || b.i.style) ? 1 : 0) - ((a.i.image || a.i.style) ? 1 : 0) || a.n - b.n);
       if (!items.length) return;
       list.innerHTML = items.map(({ i, n }) => {
         const w = whenLabel(i, n, today);
         const href = i.cta && safeHref(i.cta.href);
         const img = i.image && /^assets\/[\w\/.-]+$/.test(i.image) ? i.image : '';
-        return `<li class="wo-card${img ? ' wo-feature' : ''}${n === 0 && w.badge === 'TODAY' ? ' is-today' : ''}">
-          ${img ? `<img class="wo-img" src="${esc(img)}" alt="" loading="lazy">` : ''}
+        const retro = i.style === 'retro';
+        return `<li class="wo-card${img || retro ? ' wo-feature' : ''}${retro ? ' wo-retro' : ''}${n === 0 && w.badge === 'TODAY' ? ' is-today' : ''}">
+          ${img ? `<img class="wo-img" src="${esc(img)}" alt="" loading="lazy">` : ''}${retro ? '<div class="wo-vinyl" aria-hidden="true"><span></span></div><p class="wo-retro-word" aria-hidden="true">THROW<br>BACK</p>' : ''}
           <div class="wo-badge"><b>${esc(w.badge)}</b></div>
           <div class="wo-body">
             ${i.tag ? `<p class="wo-tag">${esc(i.tag)}</p>` : ''}

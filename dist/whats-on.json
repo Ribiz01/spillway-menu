@@ -7,12 +7,12 @@
         "thu"
       ],
       "tag": "Weekly special",
-      "image": "assets/throwback-thursday.webp",
       "detail": "Old-school hits, vinyl vibes and the grill fired up. Bring your crew and relive the classics.",
       "cta": {
         "label": "I'm coming on WhatsApp",
         "href": "https://wa.me/260571006354?text=Hi%20Spillway%21%20I%27m%20coming%20to%20Throwback%20Thursday%20%F0%9F%8E%B6"
-      }
+      },
+      "style": "retro"
     },
     {
       "title": "Book Spillway for your event",
