@@ -48,6 +48,7 @@
         .map(i => ({ i, n: nextIn(i, today) }))
         .filter(x => x.n !== null)
         .sort((a, b) => ((b.i.image || b.i.style) ? 1 : 0) - ((a.i.image || a.i.style) ? 1 : 0) || a.n - b.n);
+      renderSpecials(data, today);
       if (!items.length) return;
       list.innerHTML = items.map(({ i, n }) => {
         const w = whenLabel(i, n, today);
@@ -68,6 +69,29 @@
       }).join('');
       list.hidden = false;
     } catch (e) { /* leave event list hidden */ }
+  }
+
+  function renderSpecials(data, today) {
+    const wrap = document.getElementById('wo-specials'), week = document.getElementById('wo-week');
+    if (!wrap || !week || !Array.isArray(data.specials)) return;
+    const order = ['mon','tue','wed','thu','fri','sat','sun'];
+    const todayKey = DAYS[today.getDay()];
+    const list = data.specials.filter(s => s && s.title && order.includes(String(s.day).toLowerCase().slice(0,3)))
+      .sort((a, b) => order.indexOf(a.day.slice(0,3)) - order.indexOf(b.day.slice(0,3)));
+    if (!list.length) return;
+    if (matchMedia('(max-width: 740px)').matches) {
+      const ti = list.findIndex(s => s.day.slice(0,3) === todayKey);
+      if (ti > 0) list.push(...list.splice(0, ti)); // phones: start from today
+    }
+    week.innerHTML = list.map(s => {
+      const k = s.day.toLowerCase().slice(0,3), isToday = k === todayKey;
+      const photo = s.photo && /^assets\/[\w\/.-]+$/.test(s.photo) ? s.photo : '';
+      return `<li class="wo-day${isToday ? ' is-today' : ''}"${isToday ? ' aria-current="date"' : ''}>
+        ${photo ? `<div class="wo-day-photo"><img src="${esc(photo)}" alt="" loading="lazy"></div>` : ''}
+        <div class="wo-day-body"><p class="wo-day-name">${isToday ? 'TODAY · ' : ''}${esc(NAMES[k].toUpperCase())}</p><h4>${esc(s.title)}</h4>${s.detail ? `<p>${esc(s.detail)}</p>` : ''}</div>
+      </li>`;
+    }).join('');
+    wrap.hidden = false;
   }
 
   const WHATSAPP = '260571006354';

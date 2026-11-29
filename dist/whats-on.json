@@ -32,5 +32,50 @@
         "href": "tel:+260571006354"
       }
     }
+  ],
+  "_specials_howto": "'specials' = the weekly specials row. One per day (mon..sun). Fields: day, title, detail, photo (path in assets/). Today's special is highlighted automatically. Remove a day to leave it blank.",
+  "specials": [
+    {
+      "day": "mon",
+      "title": "Mosi Monday",
+      "detail": "Start the week right with ice-cold Mosi.",
+      "photo": "assets/menu/item-62.webp"
+    },
+    {
+      "day": "tue",
+      "title": "Wors Tuesday",
+      "detail": "Boerewors straight off the coals, with nshima or chips.",
+      "photo": "assets/menu/item-5.webp"
+    },
+    {
+      "day": "wed",
+      "title": "Chicken Wing Wednesday",
+      "detail": "Flame-grilled wings all day. Ask about the wing deal.",
+      "photo": "assets/wings.webp"
+    },
+    {
+      "day": "thu",
+      "title": "Throwback Thursday",
+      "detail": "Old-school hits and the grill fired up.",
+      "photo": "assets/bar.webp"
+    },
+    {
+      "day": "fri",
+      "title": "Fire-Up Friday",
+      "detail": "Sharing platters for the crew to kick off the weekend.",
+      "photo": "assets/grill-platter.webp"
+    },
+    {
+      "day": "sat",
+      "title": "Shisha Saturday",
+      "detail": "Shisha, cold drinks and the weekend vibe.",
+      "photo": "assets/menu/item-86.webp"
+    },
+    {
+      "day": "sun",
+      "title": "Sunday Pot",
+      "detail": "Goat soup, vimbombo and nshima, the Sunday way.",
+      "photo": "assets/menu/item-12.webp"
+    }
   ]
 }
