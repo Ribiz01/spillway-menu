@@ -47,12 +47,14 @@
         .filter(i => i && i.title)
         .map(i => ({ i, n: nextIn(i, today) }))
         .filter(x => x.n !== null)
-        .sort((a, b) => a.n - b.n);
+        .sort((a, b) => (b.i.image ? 1 : 0) - (a.i.image ? 1 : 0) || a.n - b.n);
       if (!items.length) return;
       list.innerHTML = items.map(({ i, n }) => {
         const w = whenLabel(i, n, today);
         const href = i.cta && safeHref(i.cta.href);
-        return `<li class="wo-card${n === 0 && w.badge === 'TODAY' ? ' is-today' : ''}">
+        const img = i.image && /^assets\/[\w\/.-]+$/.test(i.image) ? i.image : '';
+        return `<li class="wo-card${img ? ' wo-feature' : ''}${n === 0 && w.badge === 'TODAY' ? ' is-today' : ''}">
+          ${img ? `<img class="wo-img" src="${esc(img)}" alt="" loading="lazy">` : ''}
           <div class="wo-badge"><b>${esc(w.badge)}</b></div>
           <div class="wo-body">
             ${i.tag ? `<p class="wo-tag">${esc(i.tag)}</p>` : ''}

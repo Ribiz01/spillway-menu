@@ -121,3 +121,20 @@ dialog.is-dragging{user-select:none;-webkit-user-select:none}
 /* Drink product tiles: photos are pre-composed square tiles, show them full-bleed */
 .is-product,.dialog-photo.is-product{background:#ece9e2!important;padding:0!important}
 .is-product img,.is-product>img{object-fit:cover!important;padding:0!important;width:100%;height:100%}
+
+/* Featured photo card (e.g. Throwback Thursdays) */
+.wo-card.wo-feature{grid-column:span 2;position:relative;overflow:hidden;min-height:340px;padding:28px;align-items:flex-end;border-color:#ffffff26}
+.wo-feature .wo-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .6s ease}
+.wo-feature:hover .wo-img{transform:scale(1.03)}
+.wo-feature::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0b111800 30%,#0b1118d9 78%,#0b1118f2)}
+.wo-feature>.wo-badge,.wo-feature>.wo-body{position:relative;z-index:2}
+.wo-feature .wo-badge{background:var(--blue);border-color:var(--blue);align-self:flex-start;position:absolute;top:22px;left:22px}
+.wo-feature .wo-body h3{font-size:clamp(30px,3.2vw,44px);line-height:.95;letter-spacing:-.01em}
+.wo-feature .wo-detail{color:#d7dee6;max-width:440px;font-size:14px}
+.wo-feature .wo-cta{background:#25d366;color:#06130b;border:0;padding:11px 16px;font-weight:600;border-radius:2px}
+.wo-feature.is-today{box-shadow:inset 0 0 0 2px var(--blue)}
+@media(max-width:740px){.wo-card.wo-feature{flex:0 0 88%;min-height:380px;padding:22px}}
+.wo-feature .wo-badge{width:66px;height:58px}
+.wo-feature .wo-body{margin-top:70px}
+@media(min-width:741px){.wo-list:has(.wo-feature){grid-template-columns:2fr 1fr}.wo-list:has(.wo-feature) .wo-card.wo-feature{grid-column:auto}}
+.site-header{background:#0b1118e6}

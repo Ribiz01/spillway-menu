@@ -415,7 +415,7 @@
  },
  "item-61": {
   "src": "assets/menu/item-61.webp",
-  "kind": "product",
+  "kind": "drink",
   "alt": "Photo illustrating Castle",
   "source_url": "https://www.thesavanna.co.uk/cdn/shop/files/IMG-1280.png?v=1760546466",
   "credit": "thesavanna.co.uk",
@@ -423,7 +423,7 @@
  },
  "item-62": {
   "src": "assets/menu/item-62.webp",
-  "kind": "product",
+  "kind": "drink",
   "alt": "Photo illustrating Mosi",
   "source_url": "https://lusakadelivery.com/cdn/shop/products/DSF0937.png?v=1620981399",
   "credit": "lusakadelivery.com",
@@ -431,7 +431,7 @@
  },
  "item-63": {
   "src": "assets/menu/item-63.webp",
-  "kind": "product",
+  "kind": "drink",
   "alt": "Photo illustrating Black Label",
   "source_url": "https://www.pnp.co.za/c/beer702806072",
   "credit": "pnp.co.za",
@@ -439,7 +439,7 @@
  },
  "item-64": {
   "src": "assets/menu/item-64.webp",
-  "kind": "product",
+  "kind": "drink",
   "alt": "Photo illustrating Castle Lite",
   "source_url": "https://mothercityliquor.co.za/products/castlelite340mlnrb",
   "credit": "mothercityliquor.co.za",

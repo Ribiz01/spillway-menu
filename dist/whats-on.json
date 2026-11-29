@@ -1,33 +1,36 @@
 {
-  "_howto": "Edit this file to change the 'This week at Spillway' section. Weekly items use \"days\" (mon tue wed thu fri sat sun) and show every week. One-off items use \"date\" (YYYY-MM-DD) and disappear after that day; they only show once they're 14 days away or less. Optional: \"time\", \"detail\", \"tag\", \"cta\" {\"label\", \"href\"}. Remove an item to hide it. If nothing is left, the section hides itself.",
+  "_howto": "Edit this file to change the 'This week at Spillway' section. Weekly items use \"days\" (mon tue wed thu fri sat sun) and show every week. One-off items use \"date\" (YYYY-MM-DD) and disappear after that day; they only show once they're 14 days away or less. Optional: \"time\", \"detail\", \"tag\", \"cta\" {\"label\", \"href\"}. Remove an item to hide it. If nothing is left, the section hides itself. Optional \"image\" (path in assets/) shows a big photo card.",
   "items": [
     {
-      "title": "SAMPLE: Friday night grill & DJ",
-      "days": ["fri"],
-      "time": "From 18:00",
-      "detail": "Replace with your real Friday event.",
-      "tag": "Music"
-    },
-    {
-      "title": "SAMPLE: Sunday family platter deal",
-      "days": ["sun"],
-      "time": "All day",
-      "detail": "Replace with your real weekend special.",
-      "tag": "Special"
-    },
-    {
-      "title": "SAMPLE: Wash + plate while you wait",
-      "days": ["mon", "tue", "wed", "thu"],
-      "time": "Weekdays",
-      "detail": "Replace with your real car wash offer.",
-      "tag": "Car wash"
+      "title": "Throwback Thursdays",
+      "days": [
+        "thu"
+      ],
+      "tag": "Weekly special",
+      "image": "assets/throwback-thursday.webp",
+      "detail": "Old-school hits, vinyl vibes and the grill fired up. Bring your crew and relive the classics.",
+      "cta": {
+        "label": "I'm coming on WhatsApp",
+        "href": "https://wa.me/260571006354?text=Hi%20Spillway%21%20I%27m%20coming%20to%20Throwback%20Thursday%20%F0%9F%8E%B6"
+      }
     },
     {
       "title": "Book Spillway for your event",
-      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+      "days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
       "detail": "Birthdays, launches and get-togethers. Call us to book the venue.",
       "tag": "Venue hire",
-      "cta": { "label": "Call 057 100 6354", "href": "tel:+260571006354" }
+      "cta": {
+        "label": "Call 057 100 6354",
+        "href": "tel:+260571006354"
+      }
     }
   ]
 }
