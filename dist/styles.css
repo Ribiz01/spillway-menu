@@ -150,3 +150,28 @@ dialog.is-dragging{user-select:none;-webkit-user-select:none}
 @keyframes wo-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.wo-vinyl{animation:none}}
 @media(max-width:740px){.wo-vinyl{width:220px;height:220px;right:-60px;bottom:-70px}.wo-retro-word{font-size:78px;top:14px;right:16px}}
+
+/* ===== Mobile: full-bleed photos that blend into the text below ===== */
+@media(max-width:740px){
+  .menu-rows,.menu-rows.multi-price{grid-template-columns:1fr;gap:0}
+  .menu-rows .menu-row,.menu-rows.multi-price .menu-row{display:grid!important;grid-template-columns:1fr auto;grid-template-areas:"photo photo" "name heart" "prices prices";gap:0 12px;align-items:end;padding:0 0 26px;margin-bottom:6px;border-bottom:0}
+  .menu-rows .menu-row>.row-photo{grid-area:photo;order:0;width:auto!important;height:auto!important;flex:none!important;aspect-ratio:1/1;margin:0 -20px;border-radius:0;background:#0b1118}
+  .menu-row>.row-photo img,.menu-row>.row-photo.is-product img{width:100%;height:100%;object-fit:cover!important;padding:0!important}
+  .menu-row>.row-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#0b111800 45%,#0b111899 72%,#0b1118 100%)}
+  .menu-rows .menu-row>.row-name{grid-area:name;position:relative;z-index:1;margin-top:-58px;padding:0;text-align:left}
+  .menu-rows .menu-row>.row-name strong{display:block;font:700 30px/1 var(--display);letter-spacing:-.01em;text-transform:uppercase;text-shadow:0 2px 18px #000a}
+  .menu-row>.row-name small{display:block;margin-top:6px;color:#c2ccd6}
+  .menu-row>.row-heart,.menu-rows.multi-price .menu-row>.row-heart{grid-area:heart;display:flex!important;position:relative;z-index:1;margin-top:-58px;align-self:end;width:40px;height:40px;border-radius:50%;background:#0b111899!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .menu-row>.row-heart svg{width:18px;height:18px}
+  .menu-row>.row-prices,.menu-rows.multi-price .menu-row>.row-prices{grid-area:prices;justify-content:flex-start;gap:28px;min-width:0;margin-top:14px}
+}
+@media(max-width:370px){.menu-row>.row-photo{margin:0 -16px}}
+/* Item sheet on mobile: big photo that fades into the details */
+@media(max-width:740px){
+  .item-dialog .dialog-photo{height:min(62vh,430px)}
+  .item-dialog .dialog-photo:after{background:linear-gradient(180deg,#0b111800 40%,#121d2acc 80%,#121d2a 100%)}
+  .item-dialog .dialog-photo.is-product>img{object-fit:cover!important;padding:0!important}
+  .item-dialog .item-detail{position:relative;z-index:2;margin-top:-40px}
+}
+@media(max-width:740px){.item-dialog .dialog-photo>span{display:none}}
+@media(max-width:740px){.menu-rows .menu-row>.row-prices{margin-left:0!important;padding-left:0!important;width:100%;order:0}}
