@@ -1,0 +1,33 @@
+{
+  "_howto": "Edit this file to change the 'This week at Spillway' section. Weekly items use \"days\" (mon tue wed thu fri sat sun) and show every week. One-off items use \"date\" (YYYY-MM-DD) and disappear after that day; they only show once they're 14 days away or less. Optional: \"time\", \"detail\", \"tag\", \"cta\" {\"label\", \"href\"}. Remove an item to hide it. If nothing is left, the section hides itself.",
+  "items": [
+    {
+      "title": "SAMPLE: Friday night grill & DJ",
+      "days": ["fri"],
+      "time": "From 18:00",
+      "detail": "Replace with your real Friday event.",
+      "tag": "Music"
+    },
+    {
+      "title": "SAMPLE: Sunday family platter deal",
+      "days": ["sun"],
+      "time": "All day",
+      "detail": "Replace with your real weekend special.",
+      "tag": "Special"
+    },
+    {
+      "title": "SAMPLE: Wash + plate while you wait",
+      "days": ["mon", "tue", "wed", "thu"],
+      "time": "Weekdays",
+      "detail": "Replace with your real car wash offer.",
+      "tag": "Car wash"
+    },
+    {
+      "title": "Book Spillway for your event",
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+      "detail": "Birthdays, launches and get-togethers. Call us to book the venue.",
+      "tag": "Venue hire",
+      "cta": { "label": "Call 057 100 6354", "href": "tel:+260571006354" }
+    }
+  ]
+}
