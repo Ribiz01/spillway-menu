@@ -117,3 +117,7 @@ dialog.is-dragging{user-select:none;-webkit-user-select:none}
 
 /* "Your table" ordering list removed — browse, save and see prices only */
 .floating-table,#add-suggested,.add-circle,.detail-quantity,#detail-add,#table-dialog{display:none!important}
+
+/* Drink product tiles: photos are pre-composed square tiles, show them full-bleed */
+.is-product,.dialog-photo.is-product{background:#ece9e2!important;padding:0!important}
+.is-product img,.is-product>img{object-fit:cover!important;padding:0!important;width:100%;height:100%}

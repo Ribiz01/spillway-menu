@@ -111,7 +111,7 @@
  },
  "item-23": {
   "src": "assets/menu/item-23.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Gordon’s Dry Gin",
   "source_url": "https://potravinydomov.itesco.sk/shop/en-SK/products/206546603",
   "credit": "potravinydomov.itesco.sk",
@@ -119,7 +119,7 @@
  },
  "item-24": {
   "src": "assets/menu/item-24.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Bombay",
   "source_url": "https://tsithaca.com/cdn/shop/files/images.jpg?v=1727450601&width=1445",
   "credit": "tsithaca.com",
@@ -127,7 +127,7 @@
  },
  "item-25": {
   "src": "assets/menu/item-25.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jägermeister",
   "source_url": "https://www.cibimarket.co.uk/products/jagermeister-original-herbal-liqueur-70-cl-6-in-a-box?srsltid=AfmBOorwZVzuufNdeTgz6f5nbpE3xxIPb5MigwOPoyW8KtRY4kvPNazU",
   "credit": "cibimarket.co.uk",
@@ -135,7 +135,7 @@
  },
  "item-26": {
   "src": "assets/menu/item-26.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jameson",
   "source_url": "https://www.mydrinksclub.com/products/jameson-triple-distilled-irish-whiskey",
   "credit": "mydrinksclub.com",
@@ -143,7 +143,7 @@
  },
  "item-27": {
   "src": "assets/menu/item-27.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Olmeca Tequila",
   "source_url": "https://www.thewinebox.co.uk/products/olmeca-silver-tequila",
   "credit": "thewinebox.co.uk",
@@ -151,7 +151,7 @@
  },
  "item-28": {
   "src": "assets/menu/item-28.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jack Daniel’s",
   "source_url": "https://secretbottle.com.au/cdn/shop/products/jack-daniels-old-no7-tennessee-whiskey-700ml-446295.jpg?v=1651474583",
   "credit": "secretbottle.com.au",
@@ -159,7 +159,7 @@
  },
  "item-29": {
   "src": "assets/menu/item-29.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Bacardi",
   "source_url": "https://www.beicevrei.ro/bacardi-rom-carta-blanca-0-7l-alc-37-5-7511",
   "credit": "beicevrei.ro",
@@ -167,7 +167,7 @@
  },
  "item-30": {
   "src": "assets/menu/item-30.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Absolut Vodka",
   "source_url": "https://www.delicando.com/fr/11931/absolut-vodka-40-vol-1l",
   "credit": "delicando.com",
@@ -175,7 +175,7 @@
  },
  "item-31": {
   "src": "assets/menu/item-31.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jameson Stout",
   "source_url": "https://www.anbl.com/jameson-caskmates-irish-whiskey-stout-edition-750ml-29462",
   "credit": "anbl.com",
@@ -183,7 +183,7 @@
  },
  "item-32": {
   "src": "assets/menu/item-32.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Johnnie Walker Black Label",
   "source_url": "https://www.superliquor.co.nz/johnnie-walker-black-label-700ml",
   "credit": "superliquor.co.nz",
@@ -191,7 +191,7 @@
  },
  "item-33": {
   "src": "assets/menu/item-33.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jameson Black Barrel",
   "source_url": "https://mercatoronline.si/izdelek/17574776/",
   "credit": "mercatoronline.si",
@@ -199,7 +199,7 @@
  },
  "item-34": {
   "src": "assets/menu/item-34.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Hennessy",
   "source_url": "https://www.hennessy.com/index.php/en-int/collection/hennessy-very-special",
   "credit": "Hennessy",
@@ -207,7 +207,7 @@
  },
  "item-35": {
   "src": "assets/menu/item-35.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenlivet 15 Years",
   "source_url": "https://winesonline.com.sg/products/glenlivet-15yo-single-malt-scotch-whisky",
   "credit": "winesonline.com.sg",
@@ -215,7 +215,7 @@
  },
  "item-36": {
   "src": "assets/menu/item-36.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Johnnie Walker Blue Label",
   "source_url": "https://www.adegaportofino.com.br/destilados/whisky/whisky-johnnie-walker-blue-label-21-anos",
   "credit": "adegaportofino.com.br",
@@ -223,7 +223,7 @@
  },
  "item-37": {
   "src": "assets/menu/item-37.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenlivet 12 Years",
   "source_url": "https://winesonline.com.sg/products/glenlivet12yearoldsinglemaltscotchwhisky",
   "credit": "winesonline.com.sg",
@@ -231,7 +231,7 @@
  },
  "item-38": {
   "src": "assets/menu/item-38.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenlivet 18 Years",
   "source_url": "https://city9.tw/products/%E6%A0%BC%E8%98%AD%E5%88%A9%E5%A8%81-18%E5%B9%B4-%E5%96%AE%E4%B8%80%E7%B4%94%E9%BA%A5%E5%A8%81%E5%A3%AB%E5%BF%8C",
   "credit": "city9.tw",
@@ -239,7 +239,7 @@
  },
  "item-39": {
   "src": "assets/menu/item-39.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenlivet Reserve",
   "source_url": "https://www.crushwineshop.ro/whisky-glenlivet-founders-reserve-single-malt-scotch-p1657",
   "credit": "crushwineshop.ro",
@@ -247,7 +247,7 @@
  },
  "item-40": {
   "src": "assets/menu/item-40.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenfiddich 15 Years",
   "source_url": "https://www.liquoronbroadway.com/cdn/shop/products/glenfiddich-single-malt-15-year-old-8487993.png?v=1759879373&width=1024",
   "credit": "liquoronbroadway.com",
@@ -255,7 +255,7 @@
  },
  "item-41": {
   "src": "assets/menu/item-41.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Hendrick’s Gin",
   "source_url": "https://www.winedispensary.com/cdn/shop/files/HendricksGin.png?v=1705346627",
   "credit": "winedispensary.com",
@@ -263,7 +263,7 @@
  },
  "item-42": {
   "src": "assets/menu/item-42.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Monkey Shoulder",
   "source_url": "https://unwindbottleshop.com/cdn/shop/files/MONKEY_SHOULDER.jpg?v=1708241651&width=1445",
   "credit": "unwindbottleshop.com",
@@ -271,7 +271,7 @@
  },
  "item-43": {
   "src": "assets/menu/item-43.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Johnnie Walker Double Black",
   "source_url": "https://mybevstore.com/products/johnnie-walker-double-black",
   "credit": "mybevstore.com",
@@ -279,7 +279,7 @@
  },
  "item-44": {
   "src": "assets/menu/item-44.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Smirnoff 1818",
   "source_url": "https://www.woolworths.co.za/prod/_/A-6001398119545",
   "credit": "woolworths.co.za",
@@ -287,7 +287,7 @@
  },
  "item-45": {
   "src": "assets/menu/item-45.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Cronier Red Wine",
   "source_url": "https://wine.delivery/product/WD-275396-M99/Cronier-Cabernet-Sauvignon-Merlot",
   "credit": "wine.delivery",
@@ -295,7 +295,7 @@
  },
  "item-46": {
   "src": "assets/menu/item-46.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Cronier White Wine",
   "source_url": "https://cronierwines.com/product/cronier-wines-natural-sweet-white/",
   "credit": "cronierwines.com",
@@ -303,7 +303,7 @@
  },
  "item-47": {
   "src": "assets/menu/item-47.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Drostdy Hof",
   "source_url": "https://kilakitu.bi/drostdy-hof-claret-select-75cl-1",
   "credit": "kilakitu.bi",
@@ -311,7 +311,7 @@
  },
  "item-48": {
   "src": "assets/menu/item-48.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Cellar Cask",
   "source_url": "https://www.carrefour.ke/mafken/en/white/cellar-cask-jhb-red-wine-750ml/p/41570",
   "credit": "carrefour.ke",
@@ -319,7 +319,7 @@
  },
  "item-49": {
   "src": "assets/menu/item-49.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Nederburg Red",
   "source_url": "https://www.vinopassione.com.br/por-tipo/tintos/vinho-nederburg-cabernet-sauvignon",
   "credit": "vinopassione.com.br",
@@ -327,7 +327,7 @@
  },
  "item-50": {
   "src": "assets/menu/item-50.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Nederburg White",
   "source_url": "https://www.pnp.co.za/nederburg-classic-sauvignon-blanc-750ml/p/000000000000905323_EA",
   "credit": "pnp.co.za",
@@ -335,7 +335,7 @@
  },
  "item-51": {
   "src": "assets/menu/item-51.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Jam Jar",
   "source_url": "https://chililiquor.com/wine/red-wine/syrahshiraz/jam-jar-sw-shiraz-750",
   "credit": "chililiquor.com",
@@ -343,7 +343,7 @@
  },
  "item-52": {
   "src": "assets/menu/item-52.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Four Cousins",
   "source_url": "https://www.makro.co.za/beverages-liquor/wines/red-wine/blended-red-wine/four-cousins-smooth-dry-red-1-x-750-ml-/p/000000000000462259_EA",
   "credit": "makro.co.za",
@@ -351,7 +351,7 @@
  },
  "item-53": {
   "src": "assets/menu/item-53.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Fat Bastard White",
   "source_url": "https://googro.co.za/products/fat-bastard-chardonnay-750ml",
   "credit": "googro.co.za",
@@ -359,7 +359,7 @@
  },
  "item-54": {
   "src": "assets/menu/item-54.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Fat Bastard Red",
   "source_url": "https://checkdat.co.za/product/fat-bastard-shiraz-red-wine-bottle-750ml/",
   "credit": "checkdat.co.za",
@@ -367,7 +367,7 @@
  },
  "item-55": {
   "src": "assets/menu/item-55.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Amarula",
   "source_url": "https://www.thesavanna.co.uk/cdn/shop/files/December_2024_99_345x%402x.png?v=1735216288",
   "credit": "thesavanna.co.uk",
@@ -375,7 +375,7 @@
  },
  "item-56": {
   "src": "assets/menu/item-56.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Optima",
   "source_url": "https://www.drinkfinder.co.uk/cdn/shop/files/xxl_8702-optima.jpg?v=1753185448",
   "credit": "drinkfinder.co.uk",
@@ -383,7 +383,7 @@
  },
  "item-57": {
   "src": "assets/menu/item-57.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Meerlust Rubicon",
   "source_url": "https://northandsouthwines.co.uk/products/meerlust-rubicon",
   "credit": "northandsouthwines.co.uk",
@@ -391,7 +391,7 @@
  },
  "item-58": {
   "src": "assets/menu/item-58.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating The Chocolate Block",
   "source_url": "https://www.thewinecollective.com.au/products/2023-boekenhoutskloof-the-chocolate-block",
   "credit": "thewinecollective.com.au",
@@ -399,7 +399,7 @@
  },
  "item-59": {
   "src": "assets/menu/item-59.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Veuve Rich",
   "source_url": "https://24bottles.ng/product/veuve-clicquot-rich/",
   "credit": "24bottles.ng",
@@ -407,7 +407,7 @@
  },
  "item-60": {
   "src": "assets/menu/item-60.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Moët",
   "source_url": "https://www.aeliadutyfree.cz/prague/en/brut-imperial-58444.html",
   "credit": "aeliadutyfree.cz",
@@ -415,7 +415,7 @@
  },
  "item-61": {
   "src": "assets/menu/item-61.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Castle",
   "source_url": "https://www.thesavanna.co.uk/cdn/shop/files/IMG-1280.png?v=1760546466",
   "credit": "thesavanna.co.uk",
@@ -423,7 +423,7 @@
  },
  "item-62": {
   "src": "assets/menu/item-62.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Mosi",
   "source_url": "https://lusakadelivery.com/cdn/shop/products/DSF0937.png?v=1620981399",
   "credit": "lusakadelivery.com",
@@ -431,7 +431,7 @@
  },
  "item-63": {
   "src": "assets/menu/item-63.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Black Label",
   "source_url": "https://www.pnp.co.za/c/beer702806072",
   "credit": "pnp.co.za",
@@ -439,7 +439,7 @@
  },
  "item-64": {
   "src": "assets/menu/item-64.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Castle Lite",
   "source_url": "https://mothercityliquor.co.za/products/castlelite340mlnrb",
   "credit": "mothercityliquor.co.za",
@@ -447,7 +447,7 @@
  },
  "item-65": {
   "src": "assets/menu/item-65.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Flying Fish",
   "source_url": "https://www.pnp.co.za/flying-fish-pressed-lemon-beer-24-x-330ml/p/000000000000603401_CS",
   "credit": "pnp.co.za",
@@ -455,7 +455,7 @@
  },
  "item-66": {
   "src": "assets/menu/item-66.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Brutal Fruit can",
   "source_url": "https://www.shoprite.co.za/product/brutal-fruit-ruby-apple-spritzer-can-500ml-10700535EA",
   "credit": "shoprite.co.za",
@@ -463,7 +463,7 @@
  },
  "item-67": {
   "src": "assets/menu/item-67.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Windhoek Lager",
   "source_url": "https://mothercityliquor.co.za/products/windhoeklager330ml-6pack",
   "credit": "mothercityliquor.co.za",
@@ -471,7 +471,7 @@
  },
  "item-68": {
   "src": "assets/menu/item-68.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Savanna",
   "source_url": "https://shop.thebeermerchant.co.za/cdn/shop/files/savanna_1024x1024.jpg?v=1773225612",
   "credit": "shop.thebeermerchant.co.za",
@@ -479,7 +479,7 @@
  },
  "item-69": {
   "src": "assets/menu/item-69.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Heineken / Silver",
   "source_url": "https://clickndrink.co.uk/heineken-24-x-330ml-nrb/",
   "credit": "clickndrink.co.uk",
@@ -487,7 +487,7 @@
  },
  "item-70": {
   "src": "assets/menu/item-70.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Corona",
   "source_url": "https://www.davidscellars.com/product-page/corona-extra-beer-bottles-355ml-4-5?srsltid=AfmBOopEawiL3C8D4XzX-kujJqE4V3gxzZRVsEp-u5myiAyVCIZCjqMq",
   "credit": "davidscellars.com",
@@ -495,7 +495,7 @@
  },
  "item-71": {
   "src": "assets/menu/item-71.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Stella",
   "source_url": "https://www.igashop.com.au/product/stella-artois-bottle-6605448",
   "credit": "igashop.com.au",
@@ -503,7 +503,7 @@
  },
  "item-72": {
   "src": "assets/menu/item-72.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Budweiser",
   "source_url": "https://item.rakuten.co.jp/abinbev/bud330_btl_24/",
   "credit": "item.rakuten.co.jp",
@@ -511,7 +511,7 @@
  },
  "item-73": {
   "src": "assets/menu/item-73.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Hunters Gold / Dry",
   "source_url": "https://mothercityliquor.co.za/products/hunters-gold-660ml",
   "credit": "mothercityliquor.co.za",
@@ -545,7 +545,7 @@
  },
  "item-80": {
   "src": "assets/menu/item-80.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Fruticana",
   "source_url": "https://www.pnp.co.za/frutica-orange-juice-430ml/p/000000000000815673_EA",
   "credit": "pnp.co.za",
@@ -553,7 +553,7 @@
  },
  "item-81": {
   "src": "assets/menu/item-81.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Fanta / Sprite / Coca-Cola / Zero",
   "source_url": "https://www.torbjorns-catering.no/produkt/brus-assortert-utvalg/",
   "credit": "torbjorns-catering.no",
@@ -561,7 +561,7 @@
  },
  "item-82": {
   "src": "assets/menu/item-82.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Schweppes can",
   "source_url": "https://www.africanhut.com/products/schweppes-dry-lemon-300ml",
   "credit": "africanhut.com",
@@ -569,7 +569,7 @@
  },
  "item-83": {
   "src": "assets/menu/item-83.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Red Bull",
   "source_url": "https://www.myamericanshop.be/products/red-bull-energy-drink-original",
   "credit": "myamericanshop.be",
@@ -587,7 +587,7 @@
  },
  "item-87": {
   "src": "assets/menu/item-87.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Coal",
   "source_url": "https://b2hookah.com/collections/blackcocos-charcoal",
   "credit": "b2hookah.com",
@@ -600,7 +600,7 @@
  },
  "item-89": {
   "src": "assets/menu/item-89.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Hennessy V.S.O.P",
   "source_url": "https://shopwinedirect.com/hennessy-vsop-cognac-750ml.html",
   "credit": "shopwinedirect.com",
@@ -608,7 +608,7 @@
  },
  "item-90": {
   "src": "assets/menu/item-90.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Don Julio",
   "source_url": "https://www.totalwine.com/spirits/tequila/blancosilver/don-julio-blanco-tequila/p/92539750",
   "credit": "totalwine.com",
@@ -616,7 +616,7 @@
  },
  "item-91": {
   "src": "assets/menu/item-91.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Cîroc",
   "source_url": "https://www.missionliquor.com/products/ciroc-vodka-750ml-1",
   "credit": "missionliquor.com",
@@ -624,7 +624,7 @@
  },
  "item-92": {
   "src": "assets/menu/item-92.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Grant’s Smoky",
   "source_url": "https://bottleofitaly.com/en-us/products/whisky-smokey-70cl-grant-s",
   "credit": "bottleofitaly.com",
@@ -632,7 +632,7 @@
  },
  "item-93": {
   "src": "assets/menu/item-93.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenfiddich 12 Years",
   "source_url": "https://www.missionliquor.com/products/glenfiddich-12-year-750ml-1",
   "credit": "missionliquor.com",
@@ -640,7 +640,7 @@
  },
  "item-94": {
   "src": "assets/menu/item-94.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating The Famous Grouse",
   "source_url": "https://www.totalwine.com/spirits/scotch/blended-scotch/famous-grouse-blended-scotch/p/1719750",
   "credit": "totalwine.com",
@@ -648,7 +648,7 @@
  },
  "item-95": {
   "src": "assets/menu/item-95.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Chivas Regal 18 Years",
   "source_url": "https://pjwine.com/products/chivas-regal-18-year-old-blended-scotch-750l",
   "credit": "pjwine.com",
@@ -656,7 +656,7 @@
  },
  "item-96": {
   "src": "assets/menu/item-96.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Chivas Regal 12 Years",
   "source_url": "https://flaskfinewines.com/products/chivas-12",
   "credit": "flaskfinewines.com",
@@ -664,7 +664,7 @@
  },
  "item-97": {
   "src": "assets/menu/item-97.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Southern Comfort Original",
   "source_url": "https://shopwinedirect.com/southern-comfort-whiskey-liqueur-70-proof-750ml.html",
   "credit": "shopwinedirect.com",
@@ -672,7 +672,7 @@
  },
  "item-98": {
   "src": "assets/menu/item-98.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Klipdrift",
   "source_url": "https://www.thewinewave.com/klipdrift-export-3-year-old-brandy-south-africa.html",
   "credit": "thewinewave.com",
@@ -680,7 +680,7 @@
  },
  "item-99": {
   "src": "assets/menu/item-99.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Malibu",
   "source_url": "https://www.walmart.com/ip/Malibu-White-Rum-with-Coconut-Liqueur-750-ml-Bottle-21-ABV/14089551",
   "credit": "walmart.com",
@@ -688,7 +688,7 @@
  },
  "item-100": {
   "src": "assets/menu/item-100.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating KWV 10 Years",
   "source_url": "https://kwv.co.za/kwv-brandy/",
   "credit": "KWV",
@@ -696,7 +696,7 @@
  },
  "item-101": {
   "src": "assets/menu/item-101.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating KWV 5 Years",
   "source_url": "https://www.thewinewave.com/kwv-5-year-old-brandy-south-africa.html",
   "credit": "thewinewave.com",
@@ -704,7 +704,7 @@
  },
  "item-102": {
   "src": "assets/menu/item-102.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating KWV 3 Years",
   "source_url": "https://www.thewinewave.com/kwv-3-year-brandy-south-africa.html",
   "credit": "thewinewave.com",
@@ -712,7 +712,7 @@
  },
  "item-103": {
   "src": "assets/menu/item-103.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Glenmorangie 12 Years",
   "source_url": "https://theliquorbarn.com/products/glenmorangie-the-original-12-year-old-750ml",
   "credit": "theliquorbarn.com",
@@ -720,7 +720,7 @@
  },
  "item-104": {
   "src": "assets/menu/item-104.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Tanqueray",
   "source_url": "https://www.totalwine.com/spirits/gin/tanqueray-london-dry-gin/p/718750",
   "credit": "totalwine.com",
@@ -728,7 +728,7 @@
  },
  "item-105": {
   "src": "assets/menu/item-105.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Old Buck Gin",
   "source_url": "https://ngf.co.za/products/old-buck-gin-750ml",
   "credit": "Norman Goodfellows",
@@ -736,7 +736,7 @@
  },
  "item-106": {
   "src": "assets/menu/item-106.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating La Motte Sauvignon Blanc",
   "source_url": "https://la-motte.com/products/2025-la-motte-sauvignon-blanc",
   "credit": "La Motte",
@@ -744,7 +744,7 @@
  },
  "item-108": {
   "src": "assets/menu/item-108.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Rupert & Rothschild",
   "source_url": "https://amsterwine.com/products/rupert-rothschild-classique-750ml",
   "credit": "amsterwine.com",
@@ -752,7 +752,7 @@
  },
  "item-109": {
   "src": "assets/menu/item-109.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating J.C. Le Roux La Fleurette",
   "source_url": "https://wine.co.za/wine/wine.aspx?WINEID=17970",
   "credit": "wine.co.za",
@@ -760,7 +760,7 @@
  },
  "item-110": {
   "src": "assets/menu/item-110.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating J.C. Le Roux La Chanson",
   "source_url": "https://wine.co.za/wine/wine.aspx?WINEID=18265",
   "credit": "wine.co.za",
@@ -768,7 +768,7 @@
  },
  "item-111": {
   "src": "assets/menu/item-111.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Mimosa",
   "source_url": "https://kwv.co.za/product/kwv-mimosa-sparkling-spritzer/",
   "credit": "KWV",
@@ -784,7 +784,7 @@
  },
  "item-113": {
   "src": "assets/menu/item-113.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Skol",
   "source_url": "https://caribbrewery.com/alco/skol/",
   "credit": "caribbrewery.com",
@@ -792,7 +792,7 @@
  },
  "item-114": {
   "src": "assets/menu/item-114.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Heineken Zero",
   "source_url": "https://www.ubereats.com/product/b/b47e630d-859d-588a-ac30-acee120cd56a",
   "credit": "ubereats.com",
@@ -800,7 +800,7 @@
  },
  "item-115": {
   "src": "assets/menu/item-115.webp",
-  "kind": "drink",
+  "kind": "product",
   "alt": "Photo illustrating Minute Maid",
   "source_url": "https://www.hypa.africa/products/beverages/minute-maid-mango-juice-400ml-6a2915999f7c2387d9a87826/",
   "credit": "hypa.africa",
