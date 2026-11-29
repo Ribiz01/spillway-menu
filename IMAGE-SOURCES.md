@@ -2,25 +2,12 @@
 
 All images are hosted locally in `dist/assets/menu`. The menu displays representative item photos, source links, and licence attribution where applicable. Source pages and original image URLs are preserved in `dist/menu-photos.json`. Five existing illustrative images remain in place. No prices, IDs, categories or menu descriptions were changed.
 
+## Generated food photos
+
+All food items except Chicken Wings, Fish and the platters (which keep their existing illustrative images) now use a consistent set of illustrative photos generated with Bloom AI (Nov 2026): dark slate, charcoal-ember backdrop. No credit link is shown for these.
+
 ## Sourced images
 
-- Chuck: [familyfriendlyfarms.com](https://www.familyfriendlyfarms.com/blogs/recipes/chuck-steak-marinade)
-- Goat Skewers: [dbenational.org](https://www.dbenational.org/recipes/goat-brochettes)
-- Boerewors: [wonderpursuit.store](https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445)
-- Hungarian Sausage: [thefooddictator.com](https://www.thefooddictator.com/hirshon-hungarian-sausage-gyulai-kolbasz/)
-- Eggs: [lmcipolletti.com](https://www.lmcipolletti.com/ciencia-y-vida/ni-fritos-ni-revueltos-como-cocinar-los-huevos-aprovechar-sus-nutrientes-n1192426)
-- Vimbombo with Beans: [aaronetto.blogspot.com](https://aaronetto.blogspot.com/2011_05_01_archive.html)
-- Goat Soup: [food.bolt.eu](https://food.bolt.eu/en/137-accra/p/144109-jemils-kitchen/)
-- Nshima: [theafrikanstore.com](https://theafrikanstore.com/blogs/recipes/zambian-maize-meal-nshima)
-- Chips: [food.bolt.eu](https://food.bolt.eu/en/250-klaipeda/p/183770-grillox-the-chillox-liepojos-str-12/)
-- Vegetable of the Day: [oriesfarmfresh.com](https://www.oriesfarmfresh.com/blog/sauteed-garlicky-greens)
-- Coleslaw: [itsonly.recipes](https://itsonly.recipes/view/traditional-creamy-coleslaw)
-- Beans: [la.lv](https://www.la.lv/sautetas-pupinas-tomatu-merce)
-- Plain Chips: [food.bolt.eu](https://food.bolt.eu/en/250-klaipeda/p/183770-grillox-the-chillox-liepojos-str-12/)
-- Nshima: [theafrikanstore.com](https://theafrikanstore.com/blogs/recipes/zambian-maize-meal-nshima)
-- Sausage: [thefooddictator.com](https://www.thefooddictator.com/hirshon-hungarian-sausage-gyulai-kolbasz/)
-- Coleslaw: [itsonly.recipes](https://itsonly.recipes/view/traditional-creamy-coleslaw)
-- Boerewors: [wonderpursuit.store](https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445)
 - Gordon’s Dry Gin: [potravinydomov.itesco.sk](https://potravinydomov.itesco.sk/shop/en-SK/products/206546603)
 - Bombay: [tsithaca.com](https://tsithaca.com/cdn/shop/files/images.jpg?v=1727450601&width=1445)
 - Jägermeister: [cibimarket.co.uk](https://www.cibimarket.co.uk/products/jagermeister-original-herbal-liqueur-70-cl-6-in-a-box?srsltid=AfmBOorwZVzuufNdeTgz6f5nbpE3xxIPb5MigwOPoyW8KtRY4kvPNazU)

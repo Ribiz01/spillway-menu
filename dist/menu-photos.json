@@ -2,10 +2,7 @@
  "item-1": {
   "src": "assets/menu/item-1.webp",
   "kind": "food",
-  "alt": "Photo illustrating Chuck",
-  "source_url": "https://www.familyfriendlyfarms.com/blogs/recipes/chuck-steak-marinade",
-  "credit": "familyfriendlyfarms.com",
-  "original_url": "https://www.familyfriendlyfarms.com/cdn/shop/articles/chuck-eye_1024x1024.jpg?v=1692237336"
+  "alt": "Illustrative Chuck photograph"
  },
  "item-2": {
   "src": "assets/wings.webp",
@@ -15,10 +12,7 @@
  "item-3": {
   "src": "assets/menu/item-3.webp",
   "kind": "food",
-  "alt": "Photo illustrating Goat Skewers",
-  "source_url": "https://www.dbenational.org/recipes/goat-brochettes",
-  "credit": "dbenational.org",
-  "original_url": "https://images.squarespace-cdn.com/content/v1/5dcdc6859012af6fcd2b7ab3/1642729443501-YIRRD0TPID08DHZZYSNO/shashlik-1318864.jpg?format=1500w"
+  "alt": "Illustrative Goat Skewers photograph"
  },
  "item-4": {
   "src": "assets/fish.webp",
@@ -28,10 +22,7 @@
  "item-5": {
   "src": "assets/menu/item-5.webp",
   "kind": "food",
-  "alt": "Photo illustrating Boerewors",
-  "source_url": "https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445",
-  "credit": "wonderpursuit.store",
-  "original_url": "https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445"
+  "alt": "Illustrative Boerewors photograph"
  },
  "item-6": {
   "src": "assets/grill-platter.webp",
@@ -51,114 +42,72 @@
  "item-9": {
   "src": "assets/menu/item-9.webp",
   "kind": "food",
-  "alt": "Photo illustrating Hungarian Sausage",
-  "source_url": "https://www.thefooddictator.com/hirshon-hungarian-sausage-gyulai-kolbasz/",
-  "credit": "thefooddictator.com",
-  "original_url": "https://www.thefooddictator.com/wp-content/uploads/2018/03/hungarian-sausages.jpeg"
+  "alt": "Illustrative Hungarian Sausage photograph"
  },
  "item-10": {
   "src": "assets/menu/item-10.webp",
   "kind": "food",
-  "alt": "Photo illustrating Eggs",
-  "source_url": "https://www.lmcipolletti.com/ciencia-y-vida/ni-fritos-ni-revueltos-como-cocinar-los-huevos-aprovechar-sus-nutrientes-n1192426",
-  "credit": "lmcipolletti.com",
-  "original_url": "https://media.lmcipolletti.com/p/e58805da0454270891fc416cd5677738/adjuntos/195/imagenes/007/759/0007759440/huevo-fritojpg.jpg"
+  "alt": "Illustrative Eggs photograph"
  },
  "item-11": {
   "src": "assets/menu/item-11.webp",
   "kind": "food",
-  "alt": "Photo illustrating Vimbombo with Beans",
-  "source_url": "https://aaronetto.blogspot.com/2011_05_01_archive.html",
-  "credit": "aaronetto.blogspot.com",
-  "original_url": "https://1.bp.blogspot.com/-b59eVwCyKCY/TcslxqGF6CI/AAAAAAAAI2U/2d-pZ1k9TY8/s1600/Trotters.jpg"
+  "alt": "Illustrative Vimbombo with Beans photograph"
  },
  "item-12": {
   "src": "assets/menu/item-12.webp",
   "kind": "food",
-  "alt": "Photo illustrating Goat Soup",
-  "source_url": "https://food.bolt.eu/en/137-accra/p/144109-jemils-kitchen/",
-  "credit": "food.bolt.eu",
-  "original_url": "https://images.bolt.eu/store/2026/2026-01-13/4f199d64-a914-4f70-8269-77abd39e2352.jpeg"
+  "alt": "Illustrative Goat Soup photograph"
  },
  "item-13": {
   "src": "assets/menu/item-13.webp",
   "kind": "food",
-  "alt": "Photo illustrating Nshima",
-  "source_url": "https://theafrikanstore.com/blogs/recipes/zambian-maize-meal-nshima",
-  "credit": "theafrikanstore.com",
-  "original_url": "https://cdn.shopify.com/s/files/1/0745/8095/1353/files/Nshima-www.blackfoodie.co_480x480.webp?v=1696509545"
+  "alt": "Illustrative Nshima photograph"
  },
  "item-14": {
   "src": "assets/menu/item-14.webp",
   "kind": "food",
-  "alt": "Photo illustrating Chips",
-  "source_url": "https://food.bolt.eu/en/250-klaipeda/p/183770-grillox-the-chillox-liepojos-str-12/",
-  "credit": "food.bolt.eu",
-  "original_url": "https://images.bolt.eu/store/2025/2025-12-31/5298c6e3-0491-4bfc-9e41-7602b3e72829.png"
+  "alt": "Illustrative Chips photograph"
  },
  "item-15": {
   "src": "assets/menu/item-15.webp",
   "kind": "food",
-  "alt": "Photo illustrating Vegetable of the Day",
-  "source_url": "https://www.oriesfarmfresh.com/blog/sauteed-garlicky-greens",
-  "credit": "oriesfarmfresh.com",
-  "original_url": "https://i.imgur.com/TcFvYdn.png"
+  "alt": "Illustrative Vegetable of the Day photograph"
  },
  "item-16": {
   "src": "assets/menu/item-16.webp",
   "kind": "food",
-  "alt": "Photo illustrating Coleslaw",
-  "source_url": "https://itsonly.recipes/view/traditional-creamy-coleslaw",
-  "credit": "itsonly.recipes",
-  "original_url": "https://itsonly.recipes/images/recipeimages/traditional-creamy-coleslaw.webp"
+  "alt": "Illustrative Coleslaw photograph"
  },
  "item-17": {
   "src": "assets/menu/item-17.webp",
   "kind": "food",
-  "alt": "Photo illustrating Beans",
-  "source_url": "https://www.la.lv/sautetas-pupinas-tomatu-merce",
-  "credit": "la.lv",
-  "original_url": "https://pic.la.lv/2014/08/pupinas_tomatu_merce.jpg"
+  "alt": "Illustrative Beans photograph"
  },
  "item-18": {
   "src": "assets/menu/item-14.webp",
   "kind": "food",
-  "alt": "Photo illustrating Plain Chips",
-  "source_url": "https://food.bolt.eu/en/250-klaipeda/p/183770-grillox-the-chillox-liepojos-str-12/",
-  "credit": "food.bolt.eu",
-  "original_url": "https://images.bolt.eu/store/2025/2025-12-31/5298c6e3-0491-4bfc-9e41-7602b3e72829.png"
+  "alt": "Illustrative Plain Chips photograph"
  },
  "item-19": {
   "src": "assets/menu/item-13.webp",
   "kind": "food",
-  "alt": "Photo illustrating Nshima",
-  "source_url": "https://theafrikanstore.com/blogs/recipes/zambian-maize-meal-nshima",
-  "credit": "theafrikanstore.com",
-  "original_url": "https://cdn.shopify.com/s/files/1/0745/8095/1353/files/Nshima-www.blackfoodie.co_480x480.webp?v=1696509545"
+  "alt": "Illustrative Nshima photograph"
  },
  "item-20": {
   "src": "assets/menu/item-9.webp",
   "kind": "food",
-  "alt": "Photo illustrating Sausage",
-  "source_url": "https://www.thefooddictator.com/hirshon-hungarian-sausage-gyulai-kolbasz/",
-  "credit": "thefooddictator.com",
-  "original_url": "https://www.thefooddictator.com/wp-content/uploads/2018/03/hungarian-sausages.jpeg"
+  "alt": "Illustrative Sausage photograph"
  },
  "item-21": {
   "src": "assets/menu/item-16.webp",
   "kind": "food",
-  "alt": "Photo illustrating Coleslaw",
-  "source_url": "https://itsonly.recipes/view/traditional-creamy-coleslaw",
-  "credit": "itsonly.recipes",
-  "original_url": "https://itsonly.recipes/images/recipeimages/traditional-creamy-coleslaw.webp"
+  "alt": "Illustrative Coleslaw photograph"
  },
  "item-22": {
   "src": "assets/menu/item-5.webp",
   "kind": "food",
-  "alt": "Photo illustrating Boerewors",
-  "source_url": "https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445",
-  "credit": "wonderpursuit.store",
-  "original_url": "https://wonderpursuit.store/cdn/shop/files/Boerewors_2317eb40-2867-45bd-9100-b0b25998eaf5.jpg?v=1773416945&width=1445"
+  "alt": "Illustrative Boerewors photograph"
  },
  "item-23": {
   "src": "assets/menu/item-23.webp",
