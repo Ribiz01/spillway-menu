@@ -101,6 +101,12 @@
         dialog.style.transform = ''; dialog.style.opacity = '';
         native.show();
         measure();
+        const lp = mode === 'pop' && window.__fluidLastPress && window.__fluidLastPress();
+        if (lp) {
+          const r = dialog.getBoundingClientRect();
+          const ox = Math.max(0, Math.min(r.width, lp.x - r.left)), oy = Math.max(0, Math.min(r.height, lp.y - r.top));
+          dialog.style.transformOrigin = `${ox}px ${oy}px`;
+        } else dialog.style.transformOrigin = '';
         st.x = D; st.v = 0; apply(D);
       } else if (!wasClosing) { return; }
       // Tap-opened: critically damped, no overshoot.
@@ -192,6 +198,13 @@
       if (wasOpenAtRest) apply(0);
     });
   }
+
+  // iOS Safari only applies :active (press feedback) when a touch listener exists.
+  document.addEventListener('touchstart', () => {}, { passive: true });
+  // Remember where the user pressed, so a popup can grow out of it (spatial consistency).
+  let lastPress = null;
+  addEventListener('pointerdown', e => { lastPress = { x: e.clientX, y: e.clientY, t: performance.now() }; }, true);
+  window.__fluidLastPress = () => (lastPress && performance.now() - lastPress.t < 1500 ? lastPress : null);
 
   function init() {
     sheet(document.getElementById('item-dialog'), 'item');
