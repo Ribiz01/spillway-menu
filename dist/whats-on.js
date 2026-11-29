@@ -37,6 +37,7 @@
     const section = document.getElementById('whats-on');
     const list = document.getElementById('whats-on-list');
     if (!section || !list) return;
+    initSignup();
     try {
       const res = await fetch('whats-on.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error('unavailable');
@@ -62,8 +63,30 @@
           </div>
         </li>`;
       }).join('');
-      section.hidden = false;
-    } catch (e) { /* leave section hidden */ }
+      list.hidden = false;
+    } catch (e) { /* leave event list hidden */ }
+  }
+
+  const WHATSAPP = '260571006354';
+  function initSignup() {
+    const form = document.getElementById('wo-signup');
+    if (!form) return;
+    const err = document.getElementById('wo-error');
+    form.addEventListener('input', () => { err.hidden = true; });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = form.querySelector('#wo-name').value.trim().replace(/\s+/g, ' ');
+      const picks = [...form.querySelectorAll('input[name="interest"]:checked')].map(i => i.value);
+      const consent = form.querySelector('#wo-consent').checked;
+      let msg = '';
+      if (!name) msg = 'Please add your first name.';
+      else if (!picks.length) msg = 'Pick at least one thing to hear about.';
+      else if (!consent) msg = 'Please tick the box to agree to WhatsApp updates.';
+      err.textContent = msg; err.hidden = !msg;
+      if (msg) return;
+      const text = `Hi Spillway! Please add me to your updates list.\nName: ${name}\nTell me about: ${picks.join(', ')}\nI agree to receive WhatsApp updates from Spillway. I can reply STOP any time.`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
