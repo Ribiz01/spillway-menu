@@ -64,3 +64,53 @@
 .wo-submit:hover{background:#000!important}
 .wo-note{font-size:12px;color:#d0e2ff;margin-top:-6px}
 @media(max-width:960px){.wo-signup{grid-template-columns:1fr;gap:26px;padding:30px 24px}}
+
+/* ===== Fluid layer (Apple-style motion & materials) ===== */
+/* Response: feedback on press, instantly */
+button:not(:disabled):active,.button:active,a.button:active,.mood-links a:active,.wo-cta:active,.mobile-dock a:active,.mobile-dock button:active{transform:scale(.97);transition:transform 100ms ease-out}
+.wo-interests label:active span{transform:scale(.96);transition:transform 100ms ease-out}
+
+/* Materials: translucent chrome that content scrolls under */
+.site-header{background:#0b1118b8;-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom-color:#ffffff12}
+.mobile-dock{background:#0a1422b8;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border-top:1px solid #ffffff1c;box-shadow:inset 0 1px 0 #ffffff12}
+dialog::backdrop{opacity:var(--sheet-p,1)}
+
+/* Sheets */
+dialog[data-sheet]{will-change:transform}
+dialog.is-dragging{user-select:none;-webkit-user-select:none}
+.sheet-grabber{display:none}
+@media(max-width:740px){
+  dialog.item-dialog[open],dialog.table-dialog[open]{position:fixed;inset:auto 0 0 0;top:auto;margin:0;width:100%;max-width:100%;border:0;border-top:1px solid #ffffff2b;border-radius:20px 20px 0 0;box-shadow:0 -24px 70px #000a;overscroll-behavior:contain}
+  dialog.item-dialog[open]{max-height:calc(100dvh - 28px)}
+  dialog.table-dialog[open]{height:calc(100dvh - 28px);max-height:calc(100dvh - 28px);padding-top:34px}
+  .item-dialog .dialog-photo{border-radius:20px 20px 0 0}
+  .sheet-grabber{display:flex;position:sticky;top:0;height:30px;margin-bottom:-30px;justify-content:center;align-items:center;z-index:6;touch-action:none;cursor:grab}
+  .table-dialog .sheet-grabber{margin-top:-34px;margin-bottom:4px}
+  .sheet-grabber::before{content:"";width:38px;height:5px;border-radius:3px;background:#ffffffb3;box-shadow:0 1px 6px #0006}
+  dialog.is-dragging .sheet-grabber{cursor:grabbing}
+}
+
+/* Table count gives a small pop when something lands on the table */
+.table-count.bump{animation:count-bump .32s cubic-bezier(.3,1.6,.5,1)}
+@keyframes count-bump{40%{transform:scale(1.35)}100%{transform:scale(1)}}
+
+/* Typography: tighten large display text as it grows */
+.wo-head h2{letter-spacing:-.01em}
+.wo-signup h3{letter-spacing:-.01em}
+.wo-field input.is-invalid{border-color:#ffd0d0;box-shadow:0 0 0 1px #ffd0d0}
+
+/* Accessibility */
+@media(prefers-reduced-motion:reduce){
+  button:active,.button:active,a:active{transform:none!important}
+  .table-count.bump{animation:none}
+}
+@media(prefers-reduced-transparency:reduce){
+  .site-header{background:#0b1118;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .mobile-dock{background:#0a1422;backdrop-filter:none;-webkit-backdrop-filter:none}
+  dialog::backdrop{background:#03090ef0;backdrop-filter:none}
+}
+@media(prefers-contrast:more){
+  .site-header{background:#0b1118;border-bottom-color:#ffffff66}
+  .mobile-dock{background:#0a1422;border-top-color:#ffffff66}
+  .wo-card,dialog{border-color:#ffffff80}
+}
