@@ -2,9 +2,9 @@
    Preview any time with ?xmas=1, switch off with ?xmas=0. */
 (() => {
   const params = new URLSearchParams(location.search);
-  const q = params.get('xmas');
+  const q = (params.get('xmas') || '').replace(/[^0-9a-z]/gi, '').slice(0, 1) || null; // tolerate '1.' or '1/'
   // ?xmasdate=2026-12-28 previews how a given day looks
-  const fake = /^\d{4}-\d{2}-\d{2}$/.test(params.get('xmasdate') || '') ? new Date(params.get('xmasdate') + 'T12:00:00') : null;
+  const fake = /^\d{4}-\d{2}-\d{2}$/.test((params.get('xmasdate') || '').slice(0, 10)) ? new Date(params.get('xmasdate').slice(0, 10) + 'T12:00:00') : null;
   const now = fake || new Date();
   let m = now.getMonth(), d = now.getDate();
   if (q === '1' && !fake && !((m === 11) || (m === 0 && d <= 15))) { m = 11; d = 1; } // plain preview = 1 December
