@@ -114,3 +114,6 @@ dialog.is-dragging{user-select:none;-webkit-user-select:none}
   .mobile-dock{background:#0a1422;border-top-color:#ffffff66}
   .wo-card,dialog{border-color:#ffffff80}
 }
+
+/* "Your table" ordering list removed — browse, save and see prices only */
+.floating-table,#add-suggested,.add-circle,.detail-quantity,#detail-add,#table-dialog{display:none!important}
