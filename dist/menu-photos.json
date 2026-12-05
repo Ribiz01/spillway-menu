@@ -104,11 +104,6 @@
   "kind": "food",
   "alt": "Illustrative Coleslaw photograph"
  },
- "item-22": {
-  "src": "assets/menu/item-5.webp",
-  "kind": "food",
-  "alt": "Illustrative Boerewors photograph"
- },
  "item-23": {
   "src": "assets/menu/item-23.webp",
   "kind": "product",

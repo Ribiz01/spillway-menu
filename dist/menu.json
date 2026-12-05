@@ -294,20 +294,6 @@
     "tag": ""
   },
   {
-    "id": "item-22",
-    "name": "Boerewors",
-    "group": "food",
-    "category": "extras",
-    "prices": [
-      {
-        "label": "",
-        "amount": 75
-      }
-    ],
-    "description": "",
-    "tag": ""
-  },
-  {
     "id": "item-23",
     "name": "Gordon’s Dry Gin",
     "group": "drinks",
